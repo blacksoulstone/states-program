@@ -1,0 +1,6 @@
+Population: 2020 U.S. Census. Mean elevation is rounded, as stated in the source. Flower and bird names and images: Wikipedia. Each image_page in states.csv links to its file information and license.
+
+flowers: https://en.wikipedia.org/wiki/List_of_U.S._state_and_territory_flowers
+birds: https://en.wikipedia.org/wiki/List_of_U.S._state_birds
+elevation: https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_elevation
+population: https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population
